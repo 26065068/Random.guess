@@ -9,11 +9,9 @@ public class RandomGuessJava {
 
 
     public static void main(String[] args) {
-     JOptionPane.showInputDialog(null,
-             "guess a number between 1 and 10"
-     );
+     JOptionPane.showMessageDialog(null, "guess a number between 1 and 10");
      
-     JOptionPane.showMessageDialog(null,"the number is " +(1 +(int)(Math.random())));
+     JOptionPane.showMessageDialog(null,"the number is " +(1 +(int)(Math.random()* 10 )));
         
         
         
